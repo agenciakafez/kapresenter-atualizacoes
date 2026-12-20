@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.3",
-  "arquivo": "KaPresenter-1.2.3.exe",
-  "sha256": "08cebb64934de8a05d694c8835b539105d9e62e5011e2944706c6517c7574f49",
-  "tamanho": 29491712,
-  "notas": "Prévias animadas em Propriedades e Preview, melhorias na reprodução de vídeos e correções na biblioteca, editor, fundos e Bíblia."
+  "versao": "1.2.4",
+  "arquivo": "KaPresenter-1.2.4.exe",
+  "sha256": "8da712698d4ec571b8e8c657acda82323a190682d23aa9c9a5f89b50bbe50e87",
+  "tamanho": 29457920,
+  "notas": "Otimização de memória e reprodução de vídeos até 1080p, com reaproveitamento de buffers e menos trabalho simultâneo no FFmpeg."
 }
