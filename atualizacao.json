@@ -1,7 +1,7 @@
 {
-  "versao": "1.3.0",
-  "arquivo": "KaPresenter-1.3.0.exe",
-  "sha256": "eaf86c6873616480821416d329ef640d5304364c5f1226babe83fce710f9dc01",
-  "tamanho": 34822144,
-  "notas": "Rolagem rápida em Geradores com miniaturas pré-renderizadas, diagnóstico em segundo plano e otimizações de memória, prévias, gravação e saídas."
+  "versao": "1.3.1",
+  "arquivo": "KaPresenter-1.3.1.exe",
+  "sha256": "4eaac980a295d4449e9b0ff70320ffb71dd00de7db2bc7a985da80b19a27374a",
+  "tamanho": 34883072,
+  "notas": "Otimização do público e do palco para evitar o reenvio de quadros idênticos e reduzir a espera do operador."
 }
