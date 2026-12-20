@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.4",
-  "arquivo": "KaPresenter-1.2.4.exe",
-  "sha256": "8da712698d4ec571b8e8c657acda82323a190682d23aa9c9a5f89b50bbe50e87",
-  "tamanho": 29457920,
-  "notas": "Otimização de memória e reprodução de vídeos até 1080p, com reaproveitamento de buffers e menos trabalho simultâneo no FFmpeg."
+  "versao": "1.2.5",
+  "arquivo": "KaPresenter-1.2.5.exe",
+  "sha256": "4a235b77db628ec904bb36b8a22fca8ecd675aa773543a3f87f45281c3abce25",
+  "tamanho": 29466624,
+  "notas": "Otimização da grade de geradores, navegação em apresentações grandes, verificação de mídias e prévias do operador."
 }
