@@ -1,0 +1,17 @@
+{
+    "versao":  "1.4.2",
+    "arquivo":  "KaPresenter-1.4.2.exe",
+    "sha256":  "4521c1101ee91fec523d6cf4ae7961f817c3b0379ea428f31f724caafbc4280d",
+    "tamanho":  40774656,
+    "notas":  "Flow Builder: monte cards que o programa executa sozinho, como o culto da virada com contagem, fundos, avisos, áudio e retorno espelhando o palco. Simule antes sem mexer nas telas, inicie pela aba Flow ou por gatilhos (slide, horário, cronômetro). Os Flows ficam salvos até você excluir.",
+    "instalador":  {
+                       "nome":  "KaPresenter-Setup-1.4.2-x64.exe",
+                       "partes":  [
+                                      "1.4.2-KaPresenter-Setup-1.4.2-x64.exe.001",
+                                      "1.4.2-KaPresenter-Setup-1.4.2-x64.exe.002",
+                                      "1.4.2-KaPresenter-Setup-1.4.2-x64.exe.003"
+                                  ],
+                       "sha256":  "8eb9daad4e637264deb8fa8378cf273e67d31829a6830db348d84b91ccfbb2d2",
+                       "tamanho":  100995968
+                   }
+}
