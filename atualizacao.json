@@ -1,0 +1,7 @@
+{
+    "versao":  "1.5.2",
+    "arquivo":  "KaSound-1.5.2.exe",
+    "sha256":  "e09a03363b78b160c6920e2f61040e08c241c7074cf2590ed3f1432be553156e",
+    "tamanho":  12608512,
+    "notas":  "Corrige a conexão com a mesa Ui16, que caía e voltava a cada dois segundos, sem medidores."
+}
